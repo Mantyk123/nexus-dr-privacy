@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NEXUS DR Backup — Strona główna / Application Home</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #0f141c;
+      --card: #171f2b;
+      --text: #e8eef6;
+      --muted: #a6b4c8;
+      --accent: #4ea8ff;
+      --border: #2a3648;
+    }
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --card: #ffffff;
+        --text: #16202d;
+        --muted: #4b5a6e;
+        --accent: #0b63ce;
+        --border: #d7e0ea;
+      }
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 780px;
+      margin: 48px auto;
+      padding: 32px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+    }
+    h1 { margin-top: 0; font-size: 1.85rem; }
+    h2 { margin-top: 1.8rem; font-size: 1.2rem; }
+    p, li { color: var(--text); }
+    .muted { color: var(--muted); font-size: 0.95rem; }
+    a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .nav {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin: 20px 0 28px;
+      padding: 14px 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>NEXUS DR Backup</h1>
+    <p class="muted">Prywatne narzędzie Disaster Recovery do zaszyfrowanych kopii zapasowych systemu NEXUS CORE / Personal Disaster Recovery tool for encrypted NEXUS CORE backups.</p>
+
+    <nav class="nav" aria-label="Dokumenty aplikacji">
+      <a href="./privacy.html">Polityka prywatności / Privacy Policy</a>
+      <a href="#en">English Summary</a>
+    </nav>
+
+    <h2>Opis aplikacji (PL)</h2>
+    <p>
+      <strong>NEXUS DR Backup</strong> jest prywatnym, niekomercyjnym narzędziem właściciela służącym do tworzenia,
+      szyfrowania (<strong>AES-256-GCM</strong>), weryfikowania integralności (<strong>SHA-256</strong>)
+      oraz automatycznego przesyłania zaszyfrowanych kopii zapasowych do dedykowanego katalogu
+      na Dysku Google właściciela.
+    </p>
+    <ul>
+      <li><strong>Minimalny zakres uprawnień:</strong> aplikacja korzysta wyłącznie z zakresu Google Drive API <code>https://www.googleapis.com/auth/drive.file</code> (dostęp wyłącznie do plików i folderów utworzonych przez tę aplikację).</li>
+      <li><strong>Szyfrowanie po stronie źródłowej:</strong> kopie są szyfrowane przed opuszczeniem serwera; klucz deszyfrujący i sekrety runtime są przechowywane oddzielnie poza Dyskiem Google.</li>
+      <li><strong>Wyłączne użytkowanie osobiste:</strong> aplikacja nie obsługuje publicznej rejestracji, nie wyświetla reklam i nie udostępnia danych podmiotom trzecim.</li>
+    </ul>
+
+    <h2 id="en">Application Overview (EN)</h2>
+    <p>
+      <strong>NEXUS DR Backup</strong> is a private, non-commercial personal automation utility used solely by its owner
+      to create, encrypt client-side (<strong>AES-256-GCM</strong>), verify via <strong>SHA-256</strong>,
+      and upload encrypted Disaster Recovery backups to a dedicated folder in the owner's Google Drive.
+    </p>
+    <ul>
+      <li><strong>Least-privilege OAuth scope:</strong> strictly limited to <code>https://www.googleapis.com/auth/drive.file</code> (access only to files created by this application).</li>
+      <li><strong>No third-party sharing:</strong> zero ads, zero analytics, zero third-party data transfer.</li>
+    </ul>
+
+    <footer>
+      <p>
+        Dokumentacja prawna: <a href="./privacy.html">Polityka prywatności / Privacy Policy</a><br>
+        Kontakt / Contact: <a href="mailto:furiapustki@gmail.com">furiapustki@gmail.com</a>
+      </p>
+    </footer>
+  </main>
+</body>
+</html>
